@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("Course 14")]
+[assembly: AssemblyTitle("01-MyFirstProject")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Course 14")]
+[assembly: AssemblyProduct("01-MyFirstProject")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("3ef1f0ec-cbad-45b2-94ba-0c40548d82d5")]
+[assembly: Guid("1553d63d-805b-4d04-b8c8-e9775f0370cd")]
 
 // Version information for an assembly consists of the following four values:
 //

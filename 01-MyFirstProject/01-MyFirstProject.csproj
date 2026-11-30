@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{3EF1F0EC-CBAD-45B2-94BA-0C40548D82D5}</ProjectGuid>
+    <ProjectGuid>{1553D63D-805B-4D04-B8C8-E9775F0370CD}</ProjectGuid>
     <OutputType>Exe</OutputType>
-    <RootNamespace>Course_14</RootNamespace>
-    <AssemblyName>Course 14</AssemblyName>
+    <RootNamespace>_01_MyFirstProject</RootNamespace>
+    <AssemblyName>01-MyFirstProject</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
