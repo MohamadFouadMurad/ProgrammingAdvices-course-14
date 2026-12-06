@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="01-MyFirstProject/01-MyFirstProject.csproj" />
+  <Project Path="01-MyFirstProject/01-MyFirstProject.csproj" Id="1553d63d-805b-4d04-b8c8-e9775f0370cd" />
+  <Project Path="02-Implicitly Typed Variables/02-Implicitly Typed Variables.csproj" Id="4cd56689-4170-4cb9-89f8-f6a784ab0d0f" />
+  <Project Path="Anonymous Type/05-Anonymous Type.csproj" Id="0ba927ff-a1d4-436a-a9ce-90f0d174a4b8" />
+  <Project Path="Datatypes/03-Datatypes.csproj" Id="5fa9c8b4-6c46-4edf-9362-b1f833648797" />
+  <Project Path="Dynamic type/07-Dynamic type.csproj" Id="043f04fa-1581-48f3-bc43-0e7192cc6b11" />
+  <Project Path="Enums/04-Enums and Nullable Type.csproj" Id="4ccc63ee-d211-4030-8618-a5d4b35cf713" />
+  <Project Path="Struct/06-Struct.csproj" Id="3c72819f-821f-4aad-bea1-397c58ec9099" />
 </Solution>
