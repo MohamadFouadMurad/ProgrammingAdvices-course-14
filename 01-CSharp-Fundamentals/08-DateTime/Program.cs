@@ -11,8 +11,10 @@ namespace _08_DateTime
         static void Main(string[] args)
         {
             //DateTimeConstructors();
- 
-            GetCurrentDateTime();
+
+            //GetCurrentDateTime();
+
+            DateTimeTicks();
 
             Console.ReadKey();
         }
@@ -47,9 +49,13 @@ namespace _08_DateTime
             Console.WriteLine("Today: " + today);
         }
 
-        static void TimeSpanExample()
+        static void DateTimeTicks()
         {
-            
+            Console.WriteLine(DateTime.MinValue.Ticks);
+            Console.WriteLine(DateTime.MaxValue.Ticks);
         }
+
+
     }
+    
 }
