@@ -112,6 +112,8 @@ namespace _08_DateTime
             Console.WriteLine(result);
             Console.WriteLine(result.Days);
         }
+
+
     }
     
 }
