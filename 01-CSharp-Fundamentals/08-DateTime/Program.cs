@@ -19,7 +19,9 @@ namespace _08_DateTime
 
             //DateTimeStaticFields();
 
-            DateTimeSpan();
+            //DateTimeSpan();
+
+            DateTimeSubtraction();
 
             Console.ReadKey();
         }
@@ -101,7 +103,15 @@ namespace _08_DateTime
             Console.WriteLine(newDate);
         }
 
+        static void DateTimeSubtraction()
+        {
+            DateTime dt1 = new DateTime(2023, 2, 21);
+            DateTime dt2 = new DateTime(2023, 2, 25);
+            TimeSpan result = dt2.Subtract(dt1);
 
+            Console.WriteLine(result);
+            Console.WriteLine(result.Days);
+        }
     }
     
 }
