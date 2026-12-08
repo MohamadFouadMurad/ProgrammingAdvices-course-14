@@ -14,7 +14,9 @@ namespace _08_DateTime
 
             //GetCurrentDateTime();
 
-            DateTimeTicks();
+            //DateTimeTicks();
+
+            DateTimeStaticFields();
 
             Console.ReadKey();
         }
@@ -53,6 +55,30 @@ namespace _08_DateTime
         {
             Console.WriteLine(DateTime.MinValue.Ticks);
             Console.WriteLine(DateTime.MaxValue.Ticks);
+
+            DateTime Start = DateTime.Now;
+            Console.WriteLine("Hello world");
+            DateTime End = DateTime.Now;
+
+            long Duriton = End.Ticks - Start.Ticks;
+
+            Console.WriteLine("how many ticks to run this function: " + Duriton);
+
+        }
+
+        static void DateTimeStaticFields()
+        {
+            DateTime currentDateTime = DateTime.Now;  //returns current date and time
+            DateTime todaysDate = DateTime.Today; // returns today's date
+            DateTime currentDateTimeUTC = DateTime.UtcNow;// returns current UTC date and time
+            DateTime maxDateTimeValue = DateTime.MaxValue; // returns max value of DateTime
+            DateTime minDateTimeValue = DateTime.MinValue; // returns min value of DateTime
+
+            Console.WriteLine("currentDateTime: " + currentDateTime);
+            Console.WriteLine("Today: " + todaysDate);
+            Console.WriteLine("currentDateTimeUTC: " + currentDateTimeUTC);
+            Console.WriteLine("minDateTimeValue: " + minDateTimeValue);
+            Console.WriteLine("maxDateTimeValue: " + maxDateTimeValue);
         }
 
 
