@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -16,7 +17,9 @@ namespace _08_DateTime
 
             //DateTimeTicks();
 
-            DateTimeStaticFields();
+            //DateTimeStaticFields();
+
+            DateTimeSpan();
 
             Console.ReadKey();
         }
@@ -40,7 +43,6 @@ namespace _08_DateTime
             Console.WriteLine(dt3);
             Console.WriteLine(dt4);
         }
-
 
         static void GetCurrentDateTime()
         {
@@ -79,6 +81,24 @@ namespace _08_DateTime
             Console.WriteLine("currentDateTimeUTC: " + currentDateTimeUTC);
             Console.WriteLine("minDateTimeValue: " + minDateTimeValue);
             Console.WriteLine("maxDateTimeValue: " + maxDateTimeValue);
+        }
+
+        static void DateTimeSpan()
+        {
+            DateTime dt = new DateTime(2026, 12, 8);
+
+            // Hours, Minutes, Seconds
+            TimeSpan ts = new TimeSpan(49, 25, 34);
+            Console.WriteLine(ts);
+            Console.WriteLine(ts.Days);
+            Console.WriteLine(ts.Hours);
+            Console.WriteLine(ts.Minutes);
+            Console.WriteLine(ts.Seconds);
+
+            //this will add time span to the date.
+            DateTime newDate = dt.Add(ts);
+
+            Console.WriteLine(newDate);
         }
 
 
