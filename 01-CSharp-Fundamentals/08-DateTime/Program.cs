@@ -10,25 +10,46 @@ namespace _08_DateTime
     {
         static void Main(string[] args)
         {
-            //assigns default value 01/01/0001 00:00:00
+            //DateTimeConstructors();
+ 
+            GetCurrentDateTime();
+
+            Console.ReadKey();
+        }
+
+        static void DateTimeConstructors()
+        {
+            // assigns default value 01/01/0001 00:00:00
             DateTime dt1 = new DateTime();
 
-            //assigns year, month, day
+            // assigns year, month, day
             DateTime dt2 = new DateTime(2023, 12, 31);
 
-            //assigns year, month, day, hour, min, seconds
+            // assigns year, month, day, hour, min, seconds
             DateTime dt3 = new DateTime(2023, 12, 31, 5, 10, 20);
 
-            //assigns year, month, day, hour, min, seconds, UTC timezone
+            // assigns year, month, day, hour, min, seconds, UTC timezone
             DateTime dt4 = new DateTime(2026, 12, 8, 6, 33, 20, DateTimeKind.Utc);
 
             Console.WriteLine(dt1);
             Console.WriteLine(dt2);
             Console.WriteLine(dt3);
             Console.WriteLine(dt4);
+        }
 
 
-            Console.ReadKey();
+        static void GetCurrentDateTime()
+        {
+            DateTime now = DateTime.Now;
+            DateTime today = DateTime.Today;
+
+            Console.WriteLine("Now: " + now);
+            Console.WriteLine("Today: " + today);
+        }
+
+        static void TimeSpanExample()
+        {
+            
         }
     }
 }
