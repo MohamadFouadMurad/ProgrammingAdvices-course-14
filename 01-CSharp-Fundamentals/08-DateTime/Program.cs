@@ -23,7 +23,9 @@ namespace _08_DateTime
 
             //DateTimeSubtraction();
 
-            DateTimeOperators();
+            //DateTimeOperators();
+
+            ConvertStringToDateTime();
 
             Console.ReadKey();
         }
@@ -129,6 +131,26 @@ namespace _08_DateTime
             Console.WriteLine(dt1 < dt2);
             Console.WriteLine(dt1 >= dt2);
             Console.WriteLine(dt1 <= dt2);
+        }
+
+        static void ConvertStringToDateTime()
+        {
+            string str = "5/12/2020";
+            DateTime dt;
+
+            bool isValidDate = DateTime.TryParse(str, out dt);
+
+            if (isValidDate)
+                Console.WriteLine(dt);
+            else
+                Console.WriteLine($"{str} is not a valid date string");
+
+            string invalidStr = "2026/15/40";
+
+            if (DateTime.TryParse(invalidStr, out DateTime dt2))
+                Console.WriteLine(dt2);
+            else
+                Console.WriteLine($"{invalidStr} is not a valid date string");
         }
 
 
