@@ -7,6 +7,7 @@
     <Project Path="01-CSharp-Fundamentals/05-Anonymous Type/05-Anonymous Type.csproj" Id="0ba927ff-a1d4-436a-a9ce-90f0d174a4b8" />
     <Project Path="01-CSharp-Fundamentals/06-Struct/06-Struct.csproj" Id="3c72819f-821f-4aad-bea1-397c58ec9099" />
     <Project Path="01-CSharp-Fundamentals/07-Dynamic type/07-Dynamic type.csproj" Id="043f04fa-1581-48f3-bc43-0e7192cc6b11" />
+    <Project Path="08-DateTime/08-DateTime.csproj" Id="2ed757e7-8a09-40f8-a985-3e010ce56508" />
   </Folder>
   <Folder Name="/02-Windows-Forms/" />
 </Solution>
