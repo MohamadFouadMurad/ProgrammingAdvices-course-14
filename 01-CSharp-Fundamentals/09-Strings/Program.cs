@@ -9,7 +9,9 @@ namespace _09_Strings
 
             //StringMethodsOverview();
 
-            StringInterpolation();
+            //StringInterpolation();
+
+            VerbatimStrings();
 
             Console.ReadKey();
         }
@@ -61,6 +63,18 @@ namespace _09_Strings
             Console.WriteLine($"Salary : {salary:C2}");
 
             Console.WriteLine($"Date Today : {now:dd/MM/yyyy}");
+
+
+        }
+
+        static void VerbatimStrings()
+        {
+            Console.WriteLine(@"Your \n");
+
+            string userName = "Mohamad";
+            string projectPath = $@"C:\Users\{userName}\Desktop\Folders\Programming\Course 14\n";
+
+            Console.WriteLine(projectPath);
         }
     }
 }
