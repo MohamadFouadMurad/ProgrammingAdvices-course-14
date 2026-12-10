@@ -7,7 +7,9 @@ namespace _09_Strings
         static void Main(string[] args)
         {
 
-            StringMethodsOverview();
+            //StringMethodsOverview();
+
+            StringInterpolation();
 
             Console.ReadKey();
         }
@@ -42,6 +44,23 @@ namespace _09_Strings
             Console.WriteLine(S3.TrimEnd());
         }
 
+        static void StringInterpolation()
+        {
+            string firstName = "Mohamad";
+            string lastName = "Fouad";
+            string code = "107";
 
+            string fullName = $"Mr. {firstName} {lastName}, Code: {code}";
+
+            Console.WriteLine(fullName);
+
+
+            double salary = 1234.5678;
+            DateTime now = DateTime.Now;
+
+            Console.WriteLine($"Salary : {salary:C2}");
+
+            Console.WriteLine($"Date Today : {now:dd/MM/yyyy}");
+        }
     }
 }
