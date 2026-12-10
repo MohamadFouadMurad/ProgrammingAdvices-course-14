@@ -9,6 +9,7 @@
     <Project Path="01-CSharp-Fundamentals/07-Dynamic type/07-Dynamic type.csproj" Id="043f04fa-1581-48f3-bc43-0e7192cc6b11" />
     <Project Path="01-CSharp-Fundamentals/08-DateTime/08-DateTime.csproj" Id="2ed757e7-8a09-40f8-a985-3e010ce56508" />
     <Project Path="01-CSharp-Fundamentals/09-Strings/09-Strings.csproj" Id="5d9f620a-bb45-4a40-b2cd-95c5d64b9d52" />
+    <Project Path="01-CSharp-Fundamentals/10-TypeCasting/10-TypeCasting.csproj" Id="a5b97d0a-6293-45ad-bf6f-2c9b9cee526a" />
   </Folder>
   <Folder Name="/02-Windows-Forms/" />
 </Solution>
