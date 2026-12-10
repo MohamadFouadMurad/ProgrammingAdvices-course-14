@@ -10,7 +10,9 @@ namespace _10_TypeCasting
 
             //ExplicitCasting();
 
-            TypeConversionMethods();
+            //TypeConversionMethods();
+
+            CastingEnums();
 
             Console.ReadKey();
         }
@@ -44,6 +46,30 @@ namespace _10_TypeCasting
             Console.WriteLine(Convert.ToInt32(myDouble));
             Console.WriteLine(Convert.ToString(myBool));
             Console.WriteLine(Convert.ToInt64(myInt));
+        }
+
+
+
+        enum WeekDays
+        {
+            Monday,
+            Tuesday,
+            Wednesday,
+            Thursday,
+            Friday,
+            Saturday,
+            Sunday
+        }
+
+        static void CastingEnums()
+        {
+            Console.WriteLine(WeekDays.Friday);
+
+            int day = (int)WeekDays.Friday;
+            Console.WriteLine(day);
+
+            var wd = (WeekDays)5;
+            Console.WriteLine(wd);
         }
     }
 }
