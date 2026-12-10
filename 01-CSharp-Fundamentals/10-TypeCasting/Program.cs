@@ -6,7 +6,9 @@ namespace _10_TypeCasting
     {
         static void Main(string[] args)
         {
-            ImplicitCasting();
+            //ImplicitCasting();
+
+            ExplicitCasting();
 
             Console.ReadKey();
         }
@@ -18,6 +20,15 @@ namespace _10_TypeCasting
 
             Console.WriteLine(myInt);
             Console.WriteLine(myDouble);
+        }
+
+        static void ExplicitCasting()
+        {
+            double myDouble = 17.58;
+            int myInt = (int)myDouble;
+
+            Console.WriteLine(myDouble);
+            Console.WriteLine(myInt);
         }
 
 
