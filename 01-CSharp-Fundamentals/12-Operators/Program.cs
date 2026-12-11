@@ -10,7 +10,9 @@ namespace _12_Operators
 
             //ArithmeticOperators();
 
-            RelationalOperators();
+            //RelationalOperators();
+
+            LogicalOperators();
 
 
             Console.ReadKey();
@@ -84,6 +86,45 @@ namespace _12_Operators
             Console.WriteLine($"5 <= 3   -> {5 <= 3}");
             Console.WriteLine($"10 != 2  -> {10 != 2}");
             Console.WriteLine($"\"C#\" == \"C#\" -> {"C#" == "C#"}");
+        }
+
+        static void LogicalOperators()
+        {
+            bool isTrue = true;
+            bool isFalse = false;
+
+            Console.WriteLine($"true && true   -> {isTrue && isTrue}");
+            Console.WriteLine($"true && false  -> {isTrue && isFalse}");
+            Console.WriteLine($"true || false  -> {isTrue || isFalse}");
+            Console.WriteLine($"false || false -> {isFalse || isFalse}");
+            Console.WriteLine($"!true          -> {!isTrue}");
+            Console.WriteLine($"!false         -> {!isFalse}");
+
+            int a = 10;
+            int b = 20;
+            Console.WriteLine($"(a < b) && (b == 20) -> {(a < b) && (b == 20)}");
+
+
+            //short-Circut Evaluation
+            int c1 = 1;
+            Console.WriteLine(true || c1++ > 0);
+            Console.WriteLine($"c1 = {c1}");
+
+            int c2 = 1;
+            Console.WriteLine(false || c2++ > 0);
+            Console.WriteLine($"c2 = {c2}");
+
+            int c3 = 1;
+            Console.WriteLine(false && c3++ > 0);
+            Console.WriteLine($"c3 = {c3}");
+
+            int c4 = 1;
+            Console.WriteLine(true && c4++ > 0);
+            Console.WriteLine($"c4 = {c4}");
+
+            int c5 = 1;
+            Console.WriteLine(false & c5++ > 0);
+            Console.WriteLine($"c5 = {c5}");
         }
     }
 }
