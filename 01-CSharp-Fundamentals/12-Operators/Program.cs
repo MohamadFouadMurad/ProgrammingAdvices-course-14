@@ -14,9 +14,9 @@ namespace _12_Operators
 
             //LogicalOperators();
 
-            UnaryOperators();
+            //UnaryOperators();
 
-
+            TernaryOperator();
 
             Console.ReadKey();
         }
@@ -148,5 +148,22 @@ namespace _12_Operators
             bool isActive = true;
             Console.WriteLine($"Logical Not (!isActive) -> {!isActive}");
         }
+
+        static void TernaryOperator()
+        {
+            int number = 15;
+            string result = (number % 2 == 0) ? "Even" : "Odd";
+            Console.WriteLine($"{number} is {result}");
+
+            int score = 82;
+            Console.WriteLine($"Status: {(score >= 50 ? "Pass" : "Fail")}");
+
+            int a = 10;
+            int b = 25;
+            int max = (a > b) ? a : b;
+            Console.WriteLine($"Max value: {max}");
+        }
+
+
     }
 }
