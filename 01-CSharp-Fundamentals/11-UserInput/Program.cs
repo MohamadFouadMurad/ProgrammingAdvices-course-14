@@ -8,8 +8,11 @@ namespace _11_UserInput
         static void Main(string[] args)
         {
 
-            GetUserInput();
+            //GetUserInput();
 
+            UserInputAndNubmers();
+
+            Console.ReadKey();
         }
 
         static void GetUserInput()
@@ -20,6 +23,12 @@ namespace _11_UserInput
             Console.WriteLine($"UserName is: {UserName}");
         }
 
+        static void UserInputAndNubmers()
+        {
+            Console.WriteLine("Enter your age?");
+            int Age = Convert.ToInt32(Console.ReadLine());
 
+            Console.WriteLine($"Your age is: {Age}");
+        }
     }
 }
