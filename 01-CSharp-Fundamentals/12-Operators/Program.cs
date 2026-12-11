@@ -16,7 +16,9 @@ namespace _12_Operators
 
             //UnaryOperators();
 
-            TernaryOperator();
+            //TernaryOperator();
+
+            BitwiseOperators();
 
             Console.ReadKey();
         }
@@ -164,6 +166,17 @@ namespace _12_Operators
             Console.WriteLine($"Max value: {max}");
         }
 
+        static void BitwiseOperators()
+        {
+            int a = 5; // 0101
+            int b = 3; // 0011
 
+            Console.WriteLine($"~a (~5)     -> {~a}");
+            Console.WriteLine($"a & b (5&3) -> {a & b}");
+            Console.WriteLine($"a | b (5|3) -> {a | b}");
+            Console.WriteLine($"a ^ b (5^3) -> {a ^ b}");
+            Console.WriteLine($"a << 1      -> {a << 1}");
+            Console.WriteLine($"20 >> 2     -> {20 >> 2}");
+        }
     }
 }
