@@ -11,6 +11,7 @@
     <Project Path="01-CSharp-Fundamentals/09-Strings/09-Strings.csproj" Id="5d9f620a-bb45-4a40-b2cd-95c5d64b9d52" />
     <Project Path="01-CSharp-Fundamentals/10-TypeCasting/10-TypeCasting.csproj" Id="a5b97d0a-6293-45ad-bf6f-2c9b9cee526a" />
     <Project Path="01-CSharp-Fundamentals/11-UserInput/11-UserInput.csproj" Id="344a7d58-c932-48a3-81a8-f6a8b544eb2d" />
+    <Project Path="01-CSharp-Fundamentals/12-Operators/12-Operators.csproj" Id="8a091935-fa3e-43f9-8f74-909efb91db91" />
   </Folder>
   <Folder Name="/02-Windows-Forms/" />
 </Solution>
