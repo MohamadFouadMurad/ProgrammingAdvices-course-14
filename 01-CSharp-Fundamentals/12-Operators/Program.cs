@@ -12,7 +12,10 @@ namespace _12_Operators
 
             //RelationalOperators();
 
-            LogicalOperators();
+            //LogicalOperators();
+
+            UnaryOperators();
+
 
 
             Console.ReadKey();
@@ -125,6 +128,25 @@ namespace _12_Operators
             int c5 = 1;
             Console.WriteLine(false & c5++ > 0);
             Console.WriteLine($"c5 = {c5}");
+        }
+
+        static void UnaryOperators()
+        {
+            int number = 10;
+
+            Console.WriteLine($"Unary Plus (+number)  -> {+number}");
+            Console.WriteLine($"Unary Minus (-number) -> {-number}");
+
+            Console.WriteLine($"Prefix (++number)     -> {++number}");
+            Console.WriteLine($"Postfix (number++)    -> {number++}");
+            Console.WriteLine($"After Postfix         -> {number}");
+
+            Console.WriteLine($"Prefix (--number)     -> {--number}");
+            Console.WriteLine($"Postfix (number--)    -> {number--}");
+            Console.WriteLine($"After Postfix         -> {number}");
+
+            bool isActive = true;
+            Console.WriteLine($"Logical Not (!isActive) -> {!isActive}");
         }
     }
 }
