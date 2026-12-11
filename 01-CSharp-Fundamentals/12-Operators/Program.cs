@@ -177,6 +177,20 @@ namespace _12_Operators
             Console.WriteLine($"a ^ b (5^3) -> {a ^ b}");
             Console.WriteLine($"a << 1      -> {a << 1}");
             Console.WriteLine($"20 >> 2     -> {20 >> 2}");
+
+            Console.WriteLine("\n--- Signed Bitwise Complement (int) ---");
+            int number1 = 10;
+            int result1 = ~number1;
+            Console.WriteLine($"~ Bitwise Complement: {result1}");
+            Console.WriteLine($"Binary Original   : {Convert.ToString(number1, 2).PadLeft(32, '0')}");
+            Console.WriteLine($"Binary Complement : {Convert.ToString(result1, 2).PadLeft(32, '0')}");
+
+            Console.WriteLine("\n--- Unsigned Bitwise Complement (uint) ---");
+            uint number2 = 10;
+            uint result2 = ~number2;
+            Console.WriteLine($"~ Bitwise Complement: {result2}");
+            Console.WriteLine($"Binary Original   : {Convert.ToString(number2, 2).PadLeft(32, '0')}");
+            Console.WriteLine($"Binary Complement : {Convert.ToString(result2, 2).PadLeft(32, '0')}");
         }
     }
 }
