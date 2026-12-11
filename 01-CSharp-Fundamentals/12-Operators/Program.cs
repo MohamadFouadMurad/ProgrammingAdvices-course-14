@@ -6,7 +6,9 @@ namespace _12_Operators
     {
         static void Main(string[] args)
         {
-            AssignmentOperators();
+            //AssignmentOperators();
+
+            ArithmeticOperators();
 
             Console.ReadKey();
         }
@@ -51,5 +53,25 @@ namespace _12_Operators
             Func<int, int> square = n => n * n;
             Console.WriteLine($"Lambda (5 => 5 * 5) -> {square(5)}");
         }
+
+        static void ArithmeticOperators()
+        {
+            int x = 5;
+            int y = 10;
+            int z = x + y;
+            Console.WriteLine($"z = x + y -> {z}");
+
+            Console.WriteLine($"6 + 3   = {6 + 3}");
+            Console.WriteLine($"10 - 6  = {10 - 6}");
+            Console.WriteLine($"4 * 2   = {4 * 2}");
+            Console.WriteLine($"10 / 5  = {10 / 5}");
+            Console.WriteLine($"16 % 3  = {16 % 3}");
+
+            Console.WriteLine($"5 / 2   = {5 / 2}");
+            Console.WriteLine($"5.0 / 2 = {5.0 / 2}");
+            Console.WriteLine($"5.5 % 2 = {5.5 % 2}");
+        }
+
+
     }
 }
