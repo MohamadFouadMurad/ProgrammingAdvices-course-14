@@ -8,7 +8,10 @@ namespace _12_Operators
         {
             //AssignmentOperators();
 
-            ArithmeticOperators();
+            //ArithmeticOperators();
+
+            RelationalOperators();
+
 
             Console.ReadKey();
         }
@@ -72,6 +75,15 @@ namespace _12_Operators
             Console.WriteLine($"5.5 % 2 = {5.5 % 2}");
         }
 
-
+        static void RelationalOperators()
+        {
+            Console.WriteLine($"6 == 4   -> {6 == 4}");
+            Console.WriteLine($"3 > 1    -> {3 > 1}");
+            Console.WriteLine($"5 < 3    -> {5 < 3}");
+            Console.WriteLine($"4 >= 4   -> {4 >= 4}");
+            Console.WriteLine($"5 <= 3   -> {5 <= 3}");
+            Console.WriteLine($"10 != 2  -> {10 != 2}");
+            Console.WriteLine($"\"C#\" == \"C#\" -> {"C#" == "C#"}");
+        }
     }
 }
