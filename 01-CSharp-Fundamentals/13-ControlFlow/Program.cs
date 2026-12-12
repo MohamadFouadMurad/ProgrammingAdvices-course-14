@@ -7,7 +7,9 @@ namespace _13_ControlFlow
     {
         static void Main(string[] args)
         {
-            IfStatements();
+            //IfStatements();
+
+            SwitchStatement();
 
             Console.ReadKey();
         }
@@ -73,5 +75,44 @@ namespace _13_ControlFlow
                 Console.WriteLine("Access Denied: No ticket.");
             }
         }
+
+        static void SwitchStatement()
+        {
+            int dayNumber = 3;
+
+            switch (dayNumber)
+            {
+                case 1:
+                    Console.WriteLine("Monday");
+                    break;
+                case 2:
+                    Console.WriteLine("Tuesday");
+                    break;
+                case 3:
+                    Console.WriteLine("Wednesday");
+                    break;
+                default:
+                    Console.WriteLine("Other day");
+                    break;
+            }
+
+            string role = "Admin";
+
+            switch (role)
+            {
+                case "Admin":
+                    Console.WriteLine("Full System Access");
+                    break;
+                case "Editor":
+                case "Author":
+                    Console.WriteLine("Content Management Access");
+                    break;
+                default:
+                    Console.WriteLine("Read-Only Access");
+                    break;
+            }
+        }
+
+
     }
 }
