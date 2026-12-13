@@ -11,7 +11,10 @@ namespace _13_ControlFlow
 
             //SwitchStatement();
 
-            TernaryControlFlow();
+            //TernaryControlFlow();
+
+            ForLoops();
+
 
 
             Console.ReadKey();
@@ -128,6 +131,30 @@ namespace _13_ControlFlow
             // Practical example returning string values
             string parity = (number % 2 == 0) ? "Even" : "Odd";
             Console.WriteLine($"{number} is {parity}");
+        }
+
+        static void ForLoops()
+        {
+            Console.WriteLine("\nForward Loop:");
+            for (int i = 1; i <= 10; i++)
+            {
+                Console.WriteLine(i);
+            }
+
+            Console.WriteLine("\nBackward Loop:");
+            for (int i = 10; i >= 1; i--)
+            {
+                Console.WriteLine(i);
+            }
+
+            Console.WriteLine("\nNested Loops:");
+            for (int i = 1; i <= 10; i++)
+            {
+                for (int j = 0; j < 10; j++)
+                {
+                    Console.WriteLine($"i={i} and j={j}");
+                }
+            }
         }
     }
 }
