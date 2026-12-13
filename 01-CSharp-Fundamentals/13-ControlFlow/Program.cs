@@ -15,7 +15,10 @@ namespace _13_ControlFlow
 
             //ForLoops();
 
-            WhileLoop();
+            //WhileLoop();
+
+            DoWhileLoop();
+
 
 
             Console.ReadKey();
@@ -167,6 +170,17 @@ namespace _13_ControlFlow
                 Console.WriteLine($"C# while Loop: Iteration {i}");
                 i++;
             }
+        }
+
+        static void DoWhileLoop()
+        {
+            int i = 1;
+
+            do
+            {
+                Console.WriteLine($"C# do...while Loop: Iteration {i}");
+                i++;
+            } while (i <= 5);
         }
     }
 }
