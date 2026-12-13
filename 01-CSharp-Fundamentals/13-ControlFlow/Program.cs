@@ -19,8 +19,9 @@ namespace _13_ControlFlow
 
             //DoWhileLoop();
 
-            BreakStatement();
+            //BreakStatement();
 
+            ContinueStatement();
 
             Console.ReadKey();
         }
@@ -199,6 +200,19 @@ namespace _13_ControlFlow
 
                 i++;
             } while (i <= 5);
+        }
+
+        static void ContinueStatement()
+        {
+            for (int i = 1; i <= 5; i++)
+            {
+                if (i == 3)
+                {
+                    continue;
+                }
+
+                Console.WriteLine($"C# Loop with continue: Iteration {i}");
+            }
         }
     }
 }
