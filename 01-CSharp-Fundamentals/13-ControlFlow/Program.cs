@@ -9,7 +9,10 @@ namespace _13_ControlFlow
         {
             //IfStatements();
 
-            SwitchStatement();
+            //SwitchStatement();
+
+            TernaryControlFlow();
+
 
             Console.ReadKey();
         }
@@ -113,6 +116,18 @@ namespace _13_ControlFlow
             }
         }
 
+        static void TernaryControlFlow()
+        {
+            int number = 12;
+            bool isEven;
 
+            // Using Ternary Operator as a shorthand for if...else
+            isEven = (number % 2 == 0) ? true : false;
+            Console.WriteLine($"Is {number} even? {isEven}");
+
+            // Practical example returning string values
+            string parity = (number % 2 == 0) ? "Even" : "Odd";
+            Console.WriteLine($"{number} is {parity}");
+        }
     }
 }
