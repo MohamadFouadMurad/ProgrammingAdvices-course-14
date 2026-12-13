@@ -13,8 +13,9 @@ namespace _13_ControlFlow
 
             //TernaryControlFlow();
 
-            ForLoops();
+            //ForLoops();
 
+            WhileLoop();
 
 
             Console.ReadKey();
@@ -154,6 +155,17 @@ namespace _13_ControlFlow
                 {
                     Console.WriteLine($"i={i} and j={j}");
                 }
+            }
+        }
+
+        static void WhileLoop()
+        {
+            int i = 1;
+
+            while (i <= 5)
+            {
+                Console.WriteLine($"C# while Loop: Iteration {i}");
+                i++;
             }
         }
     }
