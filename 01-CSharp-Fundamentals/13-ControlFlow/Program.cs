@@ -17,8 +17,9 @@ namespace _13_ControlFlow
 
             //WhileLoop();
 
-            DoWhileLoop();
+            //DoWhileLoop();
 
+            BreakStatement();
 
 
             Console.ReadKey();
@@ -179,6 +180,23 @@ namespace _13_ControlFlow
             do
             {
                 Console.WriteLine($"C# do...while Loop: Iteration {i}");
+                i++;
+            } while (i <= 5);
+        }
+
+        static void BreakStatement()
+        {
+            int i = 1;
+
+            do
+            {
+                Console.WriteLine($"C# Loop with break: Iteration {i}");
+
+                if (i == 3)
+                {
+                    break;
+                }
+
                 i++;
             } while (i <= 5);
         }
