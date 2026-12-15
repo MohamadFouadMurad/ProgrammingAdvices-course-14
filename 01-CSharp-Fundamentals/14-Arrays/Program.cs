@@ -10,7 +10,7 @@ namespace _14_Arrays
 
             //ArrayDeclaration();
 
-
+            ArrayInitialization();
 
 
             Console.ReadKey();
@@ -43,6 +43,22 @@ namespace _14_Arrays
             // Default values are automatically assigned (0 for int, null for string)
             Console.WriteLine($"age length: {age.Length}, default first element: {age[0]}");
             Console.WriteLine($"names length: {names.Length}, is first element null? {names[0] == null}");
+        }
+
+        static void ArrayInitialization()
+        {
+            // 1. Inline initialization (compiler infers size = 5)
+            int[] numbers = { 1, 2, 3, 4, 5 };
+
+            // 2. Declaration with size, followed by index-based initialization
+            int[] age = new int[5];
+            age[0] = 12;
+            age[1] = 4;
+            age[2] = 5;
+            // age[3] and age[4] remain 0 by default
+
+            Console.WriteLine($"numbers[0] = {numbers[0]}, numbers[4] = {numbers[4]}");
+            Console.WriteLine($"age[0] = {age[0]}, age[2] = {age[2]}, age[4] (default) = {age[4]}");
         }
     }
 }
