@@ -12,8 +12,9 @@ namespace _14_Arrays
 
             //ArrayInitialization();
 
-            AccessArrayElements();
+            //AccessArrayElements();
 
+            TwoDimensionalArray();
 
 
             Console.ReadKey();
@@ -85,6 +86,31 @@ namespace _14_Arrays
             for (int i = 0; i < numbers.Length; i++)
             {
                 Console.WriteLine($"Element in index {i} : {numbers[i]}");
+            }
+        }
+
+        static void TwoDimensionalArray()
+        {
+            // 1. Declare and initialize a 2x3 rectangular array
+            int[,] matrix =     {
+                        { 1, 2, 3 },
+                         { 4, 5, 6 }
+                                };
+
+            // Accessing specific elements using [row, column]
+            Console.WriteLine($"Element at [0, 0]: {matrix[0, 0]}");
+            Console.WriteLine($"Element at [1, 2]: {matrix[1, 2]}");
+            Console.WriteLine($"Total elements (Length): {matrix.Length}");
+
+            // 2. Iterating through rows and columns using GetLength(0) and GetLength(1)
+            Console.WriteLine("\nMatrix elements:");
+            for (int row = 0; row < matrix.GetLength(0); row++)
+            {
+                for (int col = 0; col < matrix.GetLength(1); col++)
+                {
+                    Console.Write($"{matrix[row, col]} ");
+                }
+                Console.WriteLine();
             }
         }
     }
