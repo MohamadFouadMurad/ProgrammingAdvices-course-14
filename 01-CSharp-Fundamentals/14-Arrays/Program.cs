@@ -10,7 +10,10 @@ namespace _14_Arrays
 
             //ArrayDeclaration();
 
-            ArrayInitialization();
+            //ArrayInitialization();
+
+            AccessArrayElements();
+
 
 
             Console.ReadKey();
@@ -59,6 +62,30 @@ namespace _14_Arrays
 
             Console.WriteLine($"numbers[0] = {numbers[0]}, numbers[4] = {numbers[4]}");
             Console.WriteLine($"age[0] = {age[0]}, age[2] = {age[2]}, age[4] (default) = {age[4]}");
+        }
+
+        static void AccessArrayElements()
+        {
+            int[] numbers = { 10, 20, 30, 40, 50 };
+
+            // 1. Reading elements using zero-based index
+            Console.WriteLine($"First element (index 0): {numbers[0]}");
+            Console.WriteLine($"Third element (index 2): {numbers[2]}");
+            Console.WriteLine($"Fifth element (index 4): {numbers[4]}");
+
+            // 2. Modifying an element at a specific index
+            numbers[2] = 300;
+            Console.WriteLine($"Modified third element (index 2): {numbers[2]}");
+
+            // 3. Last element using Length - 1 (compatible with .NET Framework / C# 7.3)
+            Console.WriteLine($"Last element: {numbers[numbers.Length - 1]}");
+
+            // 4. Access all elements using a loop
+            Console.WriteLine("\nAccess array using loop:");
+            for (int i = 0; i < numbers.Length; i++)
+            {
+                Console.WriteLine($"Element in index {i} : {numbers[i]}");
+            }
         }
     }
 }
