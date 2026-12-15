@@ -14,8 +14,9 @@ namespace _14_Arrays
 
             //AccessArrayElements();
 
-            TwoDimensionalArray();
+            //TwoDimensionalArray();
 
+            ForEachLoop();
 
             Console.ReadKey();
         }
@@ -112,6 +113,36 @@ namespace _14_Arrays
                 }
                 Console.WriteLine();
             }
+        }
+
+        static void ForEachLoop()
+        {
+            // Example 1: Iterating through a character array
+            char[] myArray = { 'H', 'e', 'l', 'l', 'o' };
+
+            foreach (char ch in myArray)
+            {
+                Console.WriteLine(ch);
+            }
+
+            // Example 2: Counting occurrences in an array
+            char[] gender = { 'm', 'f', 'm', 'm', 'm', 'f', 'f', 'm', 'm', 'f' };
+            int male = 0, female = 0;
+
+            foreach (char g in gender)
+            {
+                if (g == 'm')
+                {
+                    male++;
+                }
+                else if (g == 'f')
+                {
+                    female++;
+                }
+            }
+
+            Console.WriteLine($"Number of male = {male}");
+            Console.WriteLine($"Number of female = {female}");
         }
     }
 }
