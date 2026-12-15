@@ -6,7 +6,12 @@ namespace _14_Arrays
     {
         static void Main(string[] args)
         {
-            ArrayBounds();
+            //ArrayBounds();
+
+            //ArrayDeclaration();
+
+
+
 
             Console.ReadKey();
         }
@@ -24,6 +29,20 @@ namespace _14_Arrays
 
             Console.WriteLine($"Array Length: {numbers.Length}");
             Console.WriteLine($"Valid range of indices: 0 to {numbers.Length - 1}");
+        }
+
+        static void ArrayDeclaration()
+        {
+            // 1. Two-step declaration and memory allocation
+            int[] age;
+            age = new int[5];
+
+            // 2. Single-line declaration and memory allocation
+            string[] names = new string[3];
+
+            // Default values are automatically assigned (0 for int, null for string)
+            Console.WriteLine($"age length: {age.Length}, default first element: {age[0]}");
+            Console.WriteLine($"names length: {names.Length}, is first element null? {names[0] == null}");
         }
     }
 }
