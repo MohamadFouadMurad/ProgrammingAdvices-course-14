@@ -12,9 +12,11 @@ namespace _16_Methods
         {
             //PrintMyName();
 
-            PrintMyInfo("Mohamad Fouad Murad", 19);
+            //PrintMyInfo("Mohamad Fouad Murad", 19);
 
-            PrintMyInfo("Mohamad Fouad Murad", 19, "Riyadh, Saudi Arabia");
+            //PrintMyInfo("Mohamad Fouad Murad", 19, "Riyadh, Saudi Arabia");
+
+            PassByRefExample();
         }
 
         static void PrintMyName()
@@ -30,6 +32,29 @@ namespace _16_Methods
         static void PrintMyInfo(string name, byte age, string address = "No Address")
         {
             Console.WriteLine($"Name = {name}, Age = {age}, Address = {address}");
+        }
+
+        static void IncrementByValue(int number)
+        {
+            number += 10;
+        }
+
+        static void IncrementByRef(ref int number)
+        {
+            number += 10;
+        }
+
+        static void PassByRefExample()
+        {
+            int score = 50;
+
+            Console.WriteLine($"Initial score: {score}");
+
+            IncrementByValue(score);
+            Console.WriteLine($"After IncrementByValue: {score}"); // Remains 50
+
+            IncrementByRef(ref score);
+            Console.WriteLine($"After IncrementByRef: {score}");   // Becomes 60
         }
     }
 }
