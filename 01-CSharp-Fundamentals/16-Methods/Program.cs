@@ -18,7 +18,13 @@ namespace _16_Methods
 
             //PassByRefExample();
 
-            Console.WriteLine($"My name is {GetMyName()}");
+            //Console.WriteLine($"My name is {GetMyName()}");
+
+            // 1. Passing arguments out of order using parameter names
+            PrintChildren(child3: "Omar", child1: "Saqer", child2: "Hamza");
+
+            // 2. Skipping optional parameters using named arguments
+            CreateUser("Mohamad", city: "Al-Kharj");
         }
 
         static void PrintMyName()
@@ -62,6 +68,16 @@ namespace _16_Methods
         static string GetMyName()
         {
             return "Mohamad Fouad Murad";
+        }
+
+        static void PrintChildren(string child1, string child2, string child3)
+        {
+            Console.WriteLine($"The youngest child is: {child3}");
+        }
+
+        static void CreateUser(string name, int age = 0, bool isAdmin = false, string city = "Unknown")
+        {
+            Console.WriteLine($"Name: {name} | Age: {age} | IsAdmin: {isAdmin} | City: {city}");
         }
     }
 }
