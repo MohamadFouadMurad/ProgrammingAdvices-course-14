@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Linq;
 
 namespace _14_Arrays
 {
@@ -16,7 +17,9 @@ namespace _14_Arrays
 
             //TwoDimensionalArray();
 
-            ForEachLoop();
+            //ForEachLoop();
+
+            ArrayLinqOperations();
 
             Console.ReadKey();
         }
@@ -143,6 +146,29 @@ namespace _14_Arrays
 
             Console.WriteLine($"Number of male = {male}");
             Console.WriteLine($"Number of female = {female}");
+        }
+
+        static void ArrayLinqOperations()
+        {
+            int[] numbers = { 12, 35, -34, 23, 34 };
+
+            // Basic Aggregations (covered in the course)
+            Console.WriteLine($"Smallest Element (Min): {numbers.Min()}");
+            Console.WriteLine($"Largest Element (Max): {numbers.Max()}");
+            Console.WriteLine($"Count of Elements (Length): {numbers.Length}");
+            Console.WriteLine($"Average of Elements: {numbers.Average()}");
+            Console.WriteLine($"Sum of Elements: {numbers.Sum()}");
+
+            // Element Access & Distinct Values
+            Console.WriteLine($"First Element: {numbers.First()}");
+            Console.WriteLine($"Last Element: {numbers.Last()}");
+            Console.WriteLine($"Distinct Count: {numbers.Distinct().Count()}");
+
+            // Conditional & Predicate Queries (using Lambda Expressions)
+            Console.WriteLine($"Even Numbers Count: {numbers.Count(n => n % 2 == 0)}");
+            Console.WriteLine($"Any Negative Number?: {numbers.Any(n => n < 0)}");
+            Console.WriteLine($"Are All Numbers Positive?: {numbers.All(n => n > 0)}");
+            Console.WriteLine($"Contains 5?: {numbers.Contains(5)}");
         }
     }
 }
