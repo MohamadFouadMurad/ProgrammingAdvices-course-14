@@ -4,11 +4,51 @@ namespace _17_ExceptionsAndMisc
 {
     internal class Program
     {
+
+        static int ReadNumberInRange(int min, int max)
+        {
+            int num;
+
+            while (!int.TryParse(Console.ReadLine(), out num) || num < min || num > max)
+            {
+                Console.Write($"Invalid input! Please enter a number between {min} and {max}: ");
+            }
+
+            return num;
+        }
+
+        static void GuessNumberGame()
+        {
+            Random rand = new Random();
+            byte randomNumber = (byte)rand.Next(1, 101);
+
+            Console.Write("Please enter your guess (1 - 100): ");
+            int guess = ReadNumberInRange(1, 100);
+            int guesses = 1;
+
+            while (guess != randomNumber)
+            {
+                if (guess > randomNumber)
+                    Console.WriteLine("High guess!");
+                else
+                    Console.WriteLine("Low guess!");
+
+                Console.Write("Wrong guess, please try again: ");
+                guess = ReadNumberInRange(1, 100);
+                guesses++;
+            }
+
+            Console.WriteLine($"\n\nCorrect! The number was {randomNumber}.");
+            Console.WriteLine($"You tried {guesses} times.");
+        }
+
         static void Main(string[] args)
         {
             //TryCatchExample();
 
-            RandomNumbersExample();
+            //RandomNumbersExample();
+
+            GuessNumberGame();
         }
 
         static void TryCatchExample()
