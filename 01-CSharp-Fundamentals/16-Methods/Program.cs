@@ -12,10 +12,9 @@ namespace _16_Methods
         {
             //PrintMyName();
 
-            String name = "Mohamad fouad murad";
-            byte age = 19;
+            PrintMyInfo("Mohamad Fouad Murad", 19);
 
-            PrintMyInfo(name, age);
+            PrintMyInfo("Mohamad Fouad Murad", 19, "Riyadh, Saudi Arabia");
         }
 
         static void PrintMyName()
@@ -26,6 +25,11 @@ namespace _16_Methods
         static void PrintMyInfo(string name, byte age)
         {
             Console.WriteLine($"Name = {name}, Age = {age}");
+        }
+
+        static void PrintMyInfo(string name, byte age, string address = "No Address")
+        {
+            Console.WriteLine($"Name = {name}, Age = {age}, Address = {address}");
         }
     }
 }
