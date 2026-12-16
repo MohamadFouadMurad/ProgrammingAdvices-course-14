@@ -16,7 +16,9 @@ namespace _16_Methods
 
             //PrintMyInfo("Mohamad Fouad Murad", 19, "Riyadh, Saudi Arabia");
 
-            PassByRefExample();
+            //PassByRefExample();
+
+            Console.WriteLine($"My name is {GetMyName()}");
         }
 
         static void PrintMyName()
@@ -55,6 +57,11 @@ namespace _16_Methods
 
             IncrementByRef(ref score);
             Console.WriteLine($"After IncrementByRef: {score}");   // Becomes 60
+        }
+
+        static string GetMyName()
+        {
+            return "Mohamad Fouad Murad";
         }
     }
 }
