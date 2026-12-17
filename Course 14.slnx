@@ -18,5 +18,7 @@
     <Project Path="01-CSharp-Fundamentals/16-Methods/16-Methods.csproj" Id="e4fc7d43-d99e-4ecf-b66b-cb3e383f50c6" />
     <Project Path="01-CSharp-Fundamentals/17-ExceptionsAndMisc/17-ExceptionsAndMisc.csproj" Id="d1136d12-1ed5-415a-90f3-cba67af1ed20" />
   </Folder>
-  <Folder Name="/02-Windows-Forms/" />
+  <Folder Name="/02-Windows-Forms/">
+    <Project Path="02-Windows-Forms/01-FirstWinFormsApp/01-FirstWinFormsApp.csproj" Id="18416bd7-8cba-4f9e-801d-e5ab632ba431" />
+  </Folder>
 </Solution>
