@@ -80,5 +80,10 @@ namespace _01_FirstWinFormsApp
         {
             label1.Text = "Mohamad Fouad Murad";
         }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

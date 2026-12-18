@@ -41,6 +41,7 @@
             this.button9 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.button10 = new System.Windows.Forms.Button();
+            this.button11 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // textBox1
@@ -142,9 +143,9 @@
             // 
             // button9
             // 
-            this.button9.Location = new System.Drawing.Point(770, 293);
+            this.button9.Location = new System.Drawing.Point(964, 381);
             this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(149, 47);
+            this.button9.Size = new System.Drawing.Size(201, 128);
             this.button9.TabIndex = 10;
             this.button9.Text = "change form text";
             this.button9.UseVisualStyleBackColor = true;
@@ -163,19 +164,34 @@
             // 
             // button10
             // 
-            this.button10.Location = new System.Drawing.Point(770, 364);
+            this.button10.Location = new System.Drawing.Point(864, 245);
             this.button10.Name = "button10";
-            this.button10.Size = new System.Drawing.Size(149, 47);
+            this.button10.Size = new System.Drawing.Size(201, 128);
             this.button10.TabIndex = 12;
             this.button10.Text = "change label 1";
             this.button10.UseVisualStyleBackColor = true;
             this.button10.Click += new System.EventHandler(this.button10_Click);
             // 
+            // button11
+            // 
+            this.button11.FlatAppearance.BorderSize = 5;
+            this.button11.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            this.button11.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.button11.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button11.Location = new System.Drawing.Point(791, 109);
+            this.button11.Name = "button11";
+            this.button11.Size = new System.Drawing.Size(201, 128);
+            this.button11.TabIndex = 13;
+            this.button11.Text = "Button 11";
+            this.button11.UseVisualStyleBackColor = true;
+            this.button11.Click += new System.EventHandler(this.button11_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1084, 515);
+            this.ClientSize = new System.Drawing.Size(1172, 515);
+            this.Controls.Add(this.button11);
             this.Controls.Add(this.button10);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.button9);
@@ -211,6 +227,7 @@
         private System.Windows.Forms.Button button9;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button button10;
+        private System.Windows.Forms.Button button11;
     }
 }
 
