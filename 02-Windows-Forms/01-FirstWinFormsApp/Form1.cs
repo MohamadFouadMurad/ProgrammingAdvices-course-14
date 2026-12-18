@@ -73,7 +73,8 @@ namespace _01_FirstWinFormsApp
 
         private void button9_Click(object sender, EventArgs e)
         {
-            this.Text = "Windows desktop";
+            //this.Text = "Windows desktop";
+            this.Close();
         }
 
         private void button10_Click(object sender, EventArgs e)
