@@ -21,6 +21,6 @@
   <Folder Name="/02-Windows-Forms/">
     <Project Path="02-Windows-Forms/01-FirstWinFormsApp/01-FirstWinFormsApp.csproj" Id="18416bd7-8cba-4f9e-801d-e5ab632ba431" />
     <Project Path="02-Windows-Forms/02-PizzaProject/02-PizzaProject.csproj" Id="5251d3b6-4851-4d68-879f-aa769fcfcc0f" />
-    <Project Path="03-TextBox&amp;PictureBox&amp;Drawing/03-TextBox&amp;PictureBox&amp;Drawing.csproj" Id="64a4e8c0-c6ad-4eb5-93cb-5ac4e5ad8ab8" />
+    <Project Path="02-Windows-Forms/03-TextBox&amp;PictureBox&amp;Drawing/03-TextBox&amp;PictureBox&amp;Drawing.csproj" Id="64a4e8c0-c6ad-4eb5-93cb-5ac4e5ad8ab8" />
   </Folder>
 </Solution>
