@@ -16,7 +16,7 @@ namespace _03_TextBox_PictureBox_Drawing
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmPictureBoxExercise());
+            Application.Run(new frmDrawing());
         }
     }
 }
