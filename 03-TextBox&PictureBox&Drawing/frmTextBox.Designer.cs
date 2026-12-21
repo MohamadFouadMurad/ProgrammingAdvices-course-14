@@ -101,7 +101,7 @@
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.textBox1);
             this.Name = "frmTextBox";
-            this.Text = "po";
+            this.Text = "frmTextBox";
             this.ResumeLayout(false);
             this.PerformLayout();
 
