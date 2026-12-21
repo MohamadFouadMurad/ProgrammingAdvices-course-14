@@ -51,9 +51,11 @@
             this.rbEatIn = new System.Windows.Forms.RadioButton();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.btnShowDiscounts = new System.Windows.Forms.Button();
+            this.pbPizzaLogo = new System.Windows.Forms.PictureBox();
             this.btnOrderPizza = new System.Windows.Forms.Button();
             this.btnResetForm = new System.Windows.Forms.Button();
             this.gbOrderSummary = new System.Windows.Forms.GroupBox();
+            this.lblDiscounts = new System.Windows.Forms.Label();
             this.lblChosenQuantity = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.lblSizeTitle = new System.Windows.Forms.Label();
@@ -66,16 +68,14 @@
             this.lblChosenToppings = new System.Windows.Forms.Label();
             this.lblChosenSize = new System.Windows.Forms.Label();
             this.lblToppingTitle = new System.Windows.Forms.Label();
-            this.pbPizzaLogo = new System.Windows.Forms.PictureBox();
-            this.lblDiscounts = new System.Windows.Forms.Label();
             this.gbPizzaSize.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).BeginInit();
             this.gbCrustType.SuspendLayout();
             this.gbToppings.SuspendLayout();
             this.gbWhereToEat.SuspendLayout();
             this.pnlHeader.SuspendLayout();
-            this.gbOrderSummary.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbPizzaLogo)).BeginInit();
+            this.gbOrderSummary.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblTitle
@@ -399,6 +399,17 @@
             this.btnShowDiscounts.UseVisualStyleBackColor = false;
             this.btnShowDiscounts.Click += new System.EventHandler(this.btnShowDiscounts_Click);
             // 
+            // pbPizzaLogo
+            // 
+            this.pbPizzaLogo.BackColor = System.Drawing.Color.Transparent;
+            this.pbPizzaLogo.Image = global::_02_PizzaProject.Properties.Resources.pngtree_mouth_watering_pepperoni_pizza_slice_png_image_20340457;
+            this.pbPizzaLogo.Location = new System.Drawing.Point(218, 21);
+            this.pbPizzaLogo.Name = "pbPizzaLogo";
+            this.pbPizzaLogo.Size = new System.Drawing.Size(79, 66);
+            this.pbPizzaLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbPizzaLogo.TabIndex = 1;
+            this.pbPizzaLogo.TabStop = false;
+            // 
             // btnOrderPizza
             // 
             this.btnOrderPizza.BackColor = System.Drawing.Color.SeaGreen;
@@ -451,6 +462,18 @@
             this.gbOrderSummary.TabIndex = 8;
             this.gbOrderSummary.TabStop = false;
             this.gbOrderSummary.Text = "Order Summary";
+            // 
+            // lblDiscounts
+            // 
+            this.lblDiscounts.AutoSize = true;
+            this.lblDiscounts.BackColor = System.Drawing.Color.Red;
+            this.lblDiscounts.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDiscounts.ForeColor = System.Drawing.Color.White;
+            this.lblDiscounts.Location = new System.Drawing.Point(152, 315);
+            this.lblDiscounts.Name = "lblDiscounts";
+            this.lblDiscounts.Size = new System.Drawing.Size(65, 21);
+            this.lblDiscounts.TabIndex = 12;
+            this.lblDiscounts.Text = "0% OFF";
             // 
             // lblChosenQuantity
             // 
@@ -573,29 +596,6 @@
             this.lblToppingTitle.TabIndex = 1;
             this.lblToppingTitle.Text = "Toppings:";
             // 
-            // pbPizzaLogo
-            // 
-            this.pbPizzaLogo.BackColor = System.Drawing.Color.Transparent;
-            this.pbPizzaLogo.Image = global::_02_PizzaProject.Properties.Resources.pngtree_mouth_watering_pepperoni_pizza_slice_png_image_20340457;
-            this.pbPizzaLogo.Location = new System.Drawing.Point(218, 21);
-            this.pbPizzaLogo.Name = "pbPizzaLogo";
-            this.pbPizzaLogo.Size = new System.Drawing.Size(79, 66);
-            this.pbPizzaLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbPizzaLogo.TabIndex = 1;
-            this.pbPizzaLogo.TabStop = false;
-            // 
-            // lblDiscounts
-            // 
-            this.lblDiscounts.AutoSize = true;
-            this.lblDiscounts.BackColor = System.Drawing.Color.Red;
-            this.lblDiscounts.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDiscounts.ForeColor = System.Drawing.Color.White;
-            this.lblDiscounts.Location = new System.Drawing.Point(152, 315);
-            this.lblDiscounts.Name = "lblDiscounts";
-            this.lblDiscounts.Size = new System.Drawing.Size(65, 21);
-            this.lblDiscounts.TabIndex = 12;
-            this.lblDiscounts.Text = "0% OFF";
-            // 
             // frmPizzaOrder
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -628,9 +628,9 @@
             this.gbWhereToEat.PerformLayout();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbPizzaLogo)).EndInit();
             this.gbOrderSummary.ResumeLayout(false);
             this.gbOrderSummary.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbPizzaLogo)).EndInit();
             this.ResumeLayout(false);
 
         }
