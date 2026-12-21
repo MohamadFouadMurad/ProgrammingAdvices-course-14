@@ -1,4 +1,5 @@
-﻿using System;
+﻿using _03_TextBox_PictureBox_Drawing.Properties;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,21 @@ namespace _03_TextBox_PictureBox_Drawing
         public frmPictureBox()
         {
             InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Image = Resources.Weak;
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Image = Resources.Strong;
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Image = Image.FromFile(@"C:\Users\Lenovo\Pictures\Question mark.jpg");
         }
     }
 }

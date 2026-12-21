@@ -52,6 +52,12 @@
     <Compile Include="frmPictureBox.Designer.cs">
       <DependentUpon>frmPictureBox.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmPictureBoxExercise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPictureBoxExercise.Designer.cs">
+      <DependentUpon>frmPictureBoxExercise.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmTextBox.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -62,6 +68,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="frmPictureBox.resx">
       <DependentUpon>frmPictureBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPictureBoxExercise.resx">
+      <DependentUpon>frmPictureBoxExercise.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmTextBox.resx">
       <DependentUpon>frmTextBox.cs</DependentUpon>
@@ -74,6 +83,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -87,6 +97,24 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Strong.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Weak.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Book.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Boy.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Girl.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pen.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
