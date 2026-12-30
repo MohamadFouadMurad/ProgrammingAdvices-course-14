@@ -17,19 +17,32 @@ namespace _06_ComboBox
             InitializeComponent();
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-            comboBox1.Items.Add("new item");
-        }
-
         private void Form1_Load(object sender, EventArgs e)
         {
-            //comboBox1.SelectedIndex = 2;
+            comboBox1.SelectedIndex = 0;
         }
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
-            MessageBox.Show(comboBox1.Text);
+            switch (comboBox1.Text.ToLower())
+            {
+                case "pen":
+                    pbImage.Image = Properties.Resources.Pen;
+                    lblTitle.Text = "PEN";
+                    break;
+                case "boy":
+                    pbImage.Image = Properties.Resources.Boy;
+                    lblTitle.Text = "BOY";
+                    break;
+                case "girl":
+                    pbImage.Image = Properties.Resources.Girl;
+                    lblTitle.Text = "GIRL";
+                    break;
+                case "book":
+                    pbImage.Image = Properties.Resources.Book;
+                    lblTitle.Text = "BOOK";
+                    break;
+            }
         }
     }
 }
