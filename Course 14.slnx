@@ -25,5 +25,6 @@
     <Project Path="02-Windows-Forms/04-TicTacToeProject/04-TicTacToeProject.csproj" Id="0f6fe7a9-9707-4bae-93d3-64cd21be1517" />
     <Project Path="02-Windows-Forms/05-MaskedTextBox/05-MaskedTextBox.csproj" Id="d4a595a2-85e4-491f-8c38-e9f33d90508a" />
     <Project Path="02-Windows-Forms/06-ComboBox/06-ComboBox.csproj" Id="a5184567-237e-4da7-8714-a266125254bd" />
+    <Project Path="02-Windows-Forms/07-LinkLable/07-LinkLable.csproj" Id="fd2918cf-c014-4cac-acf7-08e325a8600a" />
   </Folder>
 </Solution>
