@@ -24,5 +24,6 @@
     <Project Path="02-Windows-Forms/03-TextBox&amp;PictureBox&amp;Drawing/03-TextBox&amp;PictureBox&amp;Drawing.csproj" Id="64a4e8c0-c6ad-4eb5-93cb-5ac4e5ad8ab8" />
     <Project Path="02-Windows-Forms/04-TicTacToeProject/04-TicTacToeProject.csproj" Id="0f6fe7a9-9707-4bae-93d3-64cd21be1517" />
     <Project Path="02-Windows-Forms/05-MaskedTextBox/05-MaskedTextBox.csproj" Id="d4a595a2-85e4-491f-8c38-e9f33d90508a" />
+    <Project Path="02-Windows-Forms/06-ComboBox/06-ComboBox.csproj" Id="a5184567-237e-4da7-8714-a266125254bd" />
   </Folder>
 </Solution>
