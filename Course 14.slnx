@@ -28,5 +28,6 @@
     <Project Path="02-Windows-Forms/07-LinkLable/07-LinkLable.csproj" Id="fd2918cf-c014-4cac-acf7-08e325a8600a" />
     <Project Path="02-Windows-Forms/08-CheckedListBox/08-CheckedListBox.csproj" Id="01d20d97-1261-4190-b3ba-6e9c2012d46f" />
     <Project Path="02-Windows-Forms/09-DateTime-Controls/09-DateTime-Controls.csproj" Id="bc6e8e57-8294-4f2d-99bb-cf5b78298694" />
+    <Project Path="02-Windows-Forms/10-Timer/10-Timer.csproj" Id="01950d59-aac7-4441-b927-28b6bc61c1ad" />
   </Folder>
 </Solution>
