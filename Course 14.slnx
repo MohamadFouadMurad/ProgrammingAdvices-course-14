@@ -30,5 +30,6 @@
     <Project Path="02-Windows-Forms/09-DateTime-Controls/09-DateTime-Controls.csproj" Id="bc6e8e57-8294-4f2d-99bb-cf5b78298694" />
     <Project Path="02-Windows-Forms/10-Timer/10-Timer.csproj" Id="01950d59-aac7-4441-b927-28b6bc61c1ad" />
     <Project Path="02-Windows-Forms/11-Notify-Icon/11-Notify-Icon.csproj" Id="a11be183-4124-44ba-a653-630b4b552101" />
+    <Project Path="02-Windows-Forms/12-ProgressBar/12-ProgressBar.csproj" Id="4435a4c6-b355-4daa-8ff7-9b4e3d10a28f" />
   </Folder>
 </Solution>
