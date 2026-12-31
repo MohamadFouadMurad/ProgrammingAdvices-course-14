@@ -29,5 +29,6 @@
     <Project Path="02-Windows-Forms/08-CheckedListBox/08-CheckedListBox.csproj" Id="01d20d97-1261-4190-b3ba-6e9c2012d46f" />
     <Project Path="02-Windows-Forms/09-DateTime-Controls/09-DateTime-Controls.csproj" Id="bc6e8e57-8294-4f2d-99bb-cf5b78298694" />
     <Project Path="02-Windows-Forms/10-Timer/10-Timer.csproj" Id="01950d59-aac7-4441-b927-28b6bc61c1ad" />
+    <Project Path="02-Windows-Forms/11-Notify-Icon/11-Notify-Icon.csproj" Id="a11be183-4124-44ba-a653-630b4b552101" />
   </Folder>
 </Solution>
